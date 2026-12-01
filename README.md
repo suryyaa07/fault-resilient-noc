@@ -321,7 +321,7 @@ The routing algorithm's ability to find a shortest available path does not by it
 |---|---|
 | Surya Karthick | Error detection, retransmission, link health and recovery |
 | Rahul Balamurugan | Router architecture, FIFOs, arbitration and mesh integration |
-| Adwaith Raju | Adaptive routing and route-selection logic |
+| Adwaith Abhilash | Adaptive routing and route-selection logic |
 
 ## 11. Development Workflow
 
